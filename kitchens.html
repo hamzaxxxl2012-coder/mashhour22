@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>المطابخ</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+img { height: 220px; object-fit: cover; }
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark mb-4">
+<div class="container">
+<a href="index.html" class="btn btn-light">⬅ رجوع</a>
+<span class="navbar-brand mx-auto">معرض المطابخ</span>
+</div>
+</nav>
+</div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>معرض صور</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+background-color: #f5f5f5;
+}
+.gallery-img {
+cursor: pointer;
+transition: transform 0.3s, box-shadow 0.3s;
+}
+.gallery-img:hover {
+transform: scale(1.05);
+box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+<body>
+
+<div class="container py-4">
+<h2 class="text-center mb-4">📷 معرض الصور</h2>
+
+<div class="row g-3">
+
+<!-- صورة -->
+<!-- غيّر img1.jpg لصورك -->
+<!-- كرر لحد img40.jpg -->
+
+<script>
+for (let i = 1; i <= 40; i++) {
+document.write(`
+<div class="col-6 col-md-3">
+<img src="1.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="2.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="3.jpeg"
+class="img-fluid rounded gallery-img"..
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="4.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="5.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="6.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="7.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="8.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="9.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="10.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="11.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="12.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="13.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="14.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="15.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="16.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="17.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="18.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="19.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="20.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="21.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="22.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="23.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="24.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="25.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="26.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="27.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="28.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="29.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="30.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="31.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="32.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="33.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="34.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="35.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="36.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="37.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="38.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="39.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+<div class="col-6 col-md-3">
+<img src="40.jpeg"
+class="img-fluid rounded gallery-img"
+data-bs-toggle="modal"
+data-bs-target="#imageModal"
+onclick="showImage(this.src)">
+</div>
+`);
+}
+</script>
+
+</div>
+</div>
+
+<!-- Modal تكبير الصورة -->
+<div class="modal fade" id="imageModal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered modal-lg">
+<div class="modal-content">
+<div class="modal-body p-0">
+<img id="modalImage" src="" class="img-fluid w-100">
+</div>
+</div>
+</div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JavaScript -->
+<script>
+function showImage(src) {
+document.getElementById("modalImage").src = src;
+}
+</script>
+
+</body>
+</html>
+
